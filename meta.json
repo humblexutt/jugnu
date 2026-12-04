@@ -1,0 +1,42 @@
+{
+  "generated": "2026-12-04T05:56:42.635Z",
+  "schedule": "Daily 06:00 Asia/Karachi (01:00 UTC)",
+  "status": {
+    "news": {
+      "ok": true,
+      "bytes": 33060
+    },
+    "urdu": {
+      "ok": true,
+      "bytes": 16421
+    },
+    "rates": {
+      "ok": true,
+      "bytes": 9009
+    },
+    "cricket": {
+      "ok": true,
+      "bytes": 1789
+    },
+    "pulse": {
+      "ok": true,
+      "bytes": 16549
+    },
+    "jobs": {
+      "ok": true,
+      "bytes": 4734
+    },
+    "recipes": {
+      "ok": true,
+      "bytes": 1921
+    },
+    "poetry": {
+      "ok": true,
+      "bytes": 994
+    },
+    "names": {
+      "ok": true,
+      "bytes": 6183
+    }
+  }
+}
